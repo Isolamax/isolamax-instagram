@@ -482,7 +482,8 @@
     "trial": "SS_PERFORMANCE",
     "media_id": "18046955579653555",
     "link": "https://www.instagram.com/reel/DgC-zhKEcnr/",
-    "publicado_em": "2026-11-22T14:07:11+00:00"
+    "publicado_em": "2026-11-22T14:07:11+00:00",
+    "obs": "dono pediu em 22/11 11h27 para não publicar ainda: apagar no app (a API não apaga); volta como post 36"
   },
   {
     "post": "35",
@@ -498,6 +499,33 @@
     "trial": "SS_PERFORMANCE",
     "media_id": "18119556968009704",
     "link": "https://www.instagram.com/reel/DgC-4MGlUC2/",
-    "publicado_em": "2026-11-22T14:07:49+00:00"
+    "publicado_em": "2026-11-22T14:07:49+00:00",
+    "obs": "dono pediu em 22/11 11h27 para não publicar ainda e o preço da 10 mm mudou para R$ 65: apagar no app (a API não apaga); volta como post 37"
+  },
+  {
+    "post": "36",
+    "titulo": "Trial Reel (refeito do post 34); o dono quer subir na manhã de 23/11: trocar o status para 'agendado' quando ele confirmar",
+    "quando": "2026-11-23T09:00:00-03:00",
+    "legenda": "Painel MPU para duto a partir de R$ 135,00 a placa, em queima de estoque até 31/12/2026. Orçamento no WhatsApp: link na bio.\n\nDutista e instalador de ar-condicionado: painel MPU de poliuretano com alumínio gofrado nas duas faces, placa de 1,20 × 2,00 m (2,4 m²).\n\n10 mm: R$ 135,00\n20 mm: R$ 182,40\n30 mm: R$ 273,60\nA placa, no Pix. No cartão, em até 3× sem juros.\n\nLaudo do IPT com Classe A de propagação de chama (NBR 9442, painel de 20 mm).\nEntrega em todo o Brasil: o frete sai de São Paulo e, para outros estados, cotamos com a transportadora.\n\nMande a lista do duto no WhatsApp (19) 3276-3660.\nEnvie para o dutista da sua obra.\n\n#paineldeduto #dutompu #climatizacao #arcondicionado #dutista",
+    "status": "aguardando-ok",
+    "tipo": "reel",
+    "midias": [
+      "midia/post36/video.mp4"
+    ],
+    "capa": "midia/post36/capa.jpg",
+    "trial": "SS_PERFORMANCE"
+  },
+  {
+    "post": "37",
+    "titulo": "Trial Reel (refeito do post 35); o dono quer subir na manhã de 23/11: trocar o status para 'agendado' quando ele confirmar",
+    "quando": "2026-11-23T09:05:00-03:00",
+    "legenda": "Placa PIR/PUR a partir de R$ 65,00 a placa, em queima de estoque até 31/12/2026. Orçamento no WhatsApp: link na bio.\n\nPlaca PIR/PUR sem revestimento, 1,20 × 2,00 m (2,4 m²), para isolar forro, parede, cobertura e câmara fria. É o isolante de menor condutividade entre os de uso comum: isola mais com menos espessura.\n\n10 mm: R$ 65,00\n20 mm: R$ 96,00\n30 mm: R$ 144,00\nA placa, no Pix. No cartão, em até 3× sem juros.\n\nEntrega em todo o Brasil: o frete sai de São Paulo e, para outros estados, cotamos com a transportadora.\n\nMande a área no WhatsApp (19) 3276-3660 que a gente calcula quantas placas você precisa.\n\n#placadepir #isolamentotermico #camarafria #construcaocivil #pir",
+    "status": "aguardando-ok",
+    "tipo": "reel",
+    "midias": [
+      "midia/post37/video.mp4"
+    ],
+    "capa": "midia/post37/capa.jpg",
+    "trial": "SS_PERFORMANCE"
   }
 ]
