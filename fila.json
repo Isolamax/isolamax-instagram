@@ -588,5 +588,17 @@
       "midia/post41/06.jpg",
       "midia/post41/07.jpg"
     ]
+  },
+  {
+    "post": "42",
+    "titulo": "Reel \"Preço Especial\" (Pop Art, sem narração, 20/30/50 mm com preço; feito em 21/12; aguardando o ok)",
+    "quando": "2026-12-23T11:30:00-03:00",
+    "legenda": "Telha sanduíche Kingspan a partir de R$ 119,90 o m² no Pix. Escolha a espessura e já veja o preço:\n\n20 mm sem forro (galvalume ou branca): R$ 119,90/m²\n30 mm com forro branco: R$ 139,90/m² (galvalume) e R$ 157,37/m² (branca)\n50 mm sem forro (galvalume ou branca): R$ 169,90/m²\n50 mm com forro branco: a partir de R$ 189,99/m²\n\nNúcleo PIR, Kingspan original, com nota fiscal e garantia de fábrica. Entrega em todo o Brasil.\n\nMande a medida do telhado e o CEP da obra: Orçamento no WhatsApp (19) 3276-3660.\n\n#telhasanduiche #telhatermica #kingspan #galpao #construcao",
+    "status": "rascunho",
+    "tipo": "reel",
+    "midias": [
+      "midia/post42/video.mp4"
+    ],
+    "capa": "midia/post42/capa.jpg"
   }
 ]
